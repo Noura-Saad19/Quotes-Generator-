@@ -7,9 +7,17 @@ p{
 
 }
 button{
-    width: 15%;
-    /* A percentage width collapses to a few pixels on a phone, so the label
-       breaks one letter per line. Keep the desktop size and give it a floor. */
-    min-width: 11rem;
-    height: 15% ;
+    /* A percentage width is narrower than the label on a wide screen, and only
+       a few pixels wide on a phone, so the label broke across lines. Size the
+       button to its label instead. */
+    width: max-content;
+    height: auto;
+    padding: 0.5rem 1.5rem;
+}
+@media (max-width: 575.98px){
+    /* The phone column is about 200px wide, so the label has to be smaller
+       than the 2em the fa-2x class gives it to stay on one line. */
+    #btnClick{
+        font-size: 1.5rem;
+    }
 }
