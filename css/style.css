@@ -8,5 +8,8 @@ p{
 }
 button{
     width: 15%;
+    /* A percentage width collapses to a few pixels on a phone, so the label
+       breaks one letter per line. Keep the desktop size and give it a floor. */
+    min-width: 11rem;
     height: 15% ;
 }
