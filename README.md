@@ -1,5 +1,7 @@
 # Quotes-Generator-
 
+**Live:** https://noura-saad19.github.io/Quotes-Generator-/
+
 A page that shows a random quote with its author, and a button to draw another one.
 
 The quotes are a fixed array in `JavaScript/main.js`, so the list is edited in the file rather than loaded from anywhere. Every press picks one at random from that array.
